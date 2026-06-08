@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eptos Uno — Sitio Oficial | MC · Obregón, Sonora · SPIT MX · Never Die</title>
+<meta name="description" content="Sitio oficial de Eptos Uno. MC de Obregón, Sonora. Co-fundador de Never Die y SPIT MX, la primera liga de batallas escritas de América Latina. Discografía, batallas y fechas.">
+<meta name="author" content="Eptos Uno">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b0a09">
+<meta name="keywords" content="Eptos Uno, SPIT MX, Never Die, rap mexicano, batallas escritas, hip hop Mexico, Obregon Sonora, MC, underground">
+
+<!-- Open Graph -->
+<meta property="og:type" content="music.musician">
+<meta property="og:title" content="Eptos Uno — Sitio Oficial | MC · Never Die · SPIT MX">
+<meta property="og:description" content="MC de Obregón, Sonora. Co-fundador de Never Die y SPIT MX, la primera liga de batallas escritas de América Latina.">
+<meta property="og:image" content="assets/eptos-portrait.png">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Eptos Uno">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Eptos Uno — Sitio Oficial">
+<meta name="twitter:description" content="MC de Obregón, Sonora. Co-fundador de Never Die y SPIT MX, la primera liga de batallas escritas de LATAM.">
+<meta name="twitter:image" content="assets/eptos-portrait.png">
+
+<!-- Preload crítico -->
+<link rel="preload" as="image" href="assets/eptos-portrait.png">
+
+<!-- JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicArtist",
+  "name": "Eptos Uno",
+  "alternateName": "La E",
+  "description": "MC de Obregón, Sonora, México. Co-fundador de Never Die y SPIT MX, la primera liga de batallas escritas de América Latina.",
+  "genre": ["Hip-Hop", "Rap", "Underground", "Batalla escrita"],
+  "foundingLocation": { "@type": "Place", "name": "Obregón, Sonora, México" },
+  "memberOf": [
+    { "@type": "MusicGroup", "name": "Never Die" },
+    { "@type": "Organization", "name": "SPIT MX" }
+  ]
+}
+</script>
+
+<link rel="icon" href="assets/logo-neverdie.png" type="image/png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- overlays -->
+<div class="grain"></div>
+<div class="scanline"></div>
+<div class="edge-vignette"></div>
+<div class="cursor-ring"><span class="ctxt"></span></div>
+<div class="cursor-dot"></div>
+
+<!-- ============ LOADER ============ -->
+<div id="loader">
+  <div class="ld-goth">Es la E,<br>baby</div>
+  <div class="ld-sub">Obregón · Sonora · Never Die</div>
+  <div class="ld-bar"><i></i></div>
+  <div class="ld-count">00</div>
+</div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <a class="brand" href="#hero" data-cursor>
+    <img src="assets/logo-eptos.png" alt="Eptos Uno">
+    <span class="b-txt">EPTOS UNO<br>OFICIAL</span>
+  </a>
+  <div class="links">
+    <a href="#now" data-cursor>Ahora</a>
+    <a href="#museo" data-cursor>Discografía</a>
+    <a href="#batallas" data-cursor>Batallas</a>
+    <a href="#fechas" data-cursor>Fechas</a>
+    <a href="#colectivo" data-cursor>Colectivo</a>
+  </div>
+  <a href="#now" class="nav-cta" id="navCta" data-cursor data-label="VAMOS">Escuchar lo nuevo</a>
+  <button class="nav-burger" id="navBurger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#now" data-mm><span class="mm-no">01</span>Ahora</a>
+  <a href="#museo" data-mm><span class="mm-no">02</span>Discografía</a>
+  <a href="#batallas" data-mm><span class="mm-no">03</span>Batallas</a>
+  <a href="#fechas" data-mm><span class="mm-no">04</span>Fechas</a>
+  <a href="#colectivo" data-mm><span class="mm-no">05</span>Colectivo</a>
+  <a href="#now" class="mm-cta" id="menuCta" data-mm>Escuchar lo nuevo ↗</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<header id="hero" data-screen-label="HERO">
+  <div class="hero-bg"><img src="assets/eptos-portrait.png" alt="Eptos Uno" fetchpriority="high"></div>
+  <div class="hero-inner">
+    <div class="hero-kicker"><span>MC · Obregón, Sonora · Desde el barrio al mundo</span></div>
+    <h1 class="hero-title">
+      <div class="l1" data-split>EPTOS</div>
+      <div class="l2" data-split>UN<em>O</em></div>
+    </h1>
+  </div>
+  <div class="hero-foot">
+    <div class="hero-slogan">
+      <div class="rot" id="rotSlogan">"Elevando el juego."</div>
+      <small>— Palabra de la E</small>
+    </div>
+    <div class="scrollcue"><span>Scroll</span><span class="ln"></span></div>
+  </div>
+  <div class="marquee" id="heroMarquee">
+    <div class="track">
+      <span>ES LA E, BABY</span><span>NEVER DIE</span><span>SPIT MX</span><span>UNDERGROUND KING</span>
+      <span>ELEVANDO EL JUEGO</span>
+      <span>ES LA E, BABY</span><span>NEVER DIE</span><span>SPIT MX</span><span>UNDERGROUND KING</span>
+      <span>ELEVANDO EL JUEGO</span>
+    </div>
+  </div>
+</header>
+
+<!-- ============ AHORA MISMO ============ -->
+<section id="now" data-screen-label="AHORA MISMO">
+  <div class="now-wrap">
+    <div class="now-top">
+      <span class="live">En este momento</span>
+      <div class="now-line"></div>
+      <span class="switch">Lo que Eptos quiere que escuches hoy ↓</span>
+    </div>
+
+    <div class="now-stage">
+      <div class="now-media">
+        <span class="tag" id="nowTag">NUEVO DROP</span>
+        <div class="slide" data-mode="drop">
+          <img src="assets/drop.jpg" alt="Drop Never Die" loading="lazy">
+        </div>
+        <div class="slide on" data-mode="musica">
+          <img src="assets/underground-king.png" alt="Underground King" loading="lazy">
+        </div>
+        <div class="slide" data-mode="batalla">
+          <img src="batallas/gino2025.jpg" alt="Eptos Uno vs Gino · Es la Liga BC 2025" loading="lazy">
+        </div>
+      </div>
+
+      <div class="now-body">
+        <div>
+          <div class="now-eyebrow" id="nowEyebrow">Último lanzamiento</div>
+          <h2 class="now-title" id="nowTitle">UNDERGROUND KING</h2>
+          <p class="now-desc" id="nowDesc">El clásico que coronó a Eptos en la escena. Boom bap crudo, pluma fina y la certeza de quien venía a reinar desde abajo.</p>
+          <div class="now-meta" id="nowMeta">
+            <div>FORMATO<b>Álbum · 2014</b></div>
+            <div>DÓNDE<b>Spotify · Apple · YT</b></div>
+            <div>ESTADO<b>Disponible ya</b></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="now-actions" id="nowActions">
+            <a class="btn" href="#" data-cursor data-label="PLAY"><span>Escúchalo</span><span class="arr">↗</span></a>
+            <a class="btn btn-ghost" href="#museo" data-cursor><span>Ver disco</span></a>
+          </div>
+
+          <div class="now-switcher">
+            <div class="sw-label">Panel del artista — prioridad de hoy</div>
+            <div class="prio-tabs" id="prioTabs">
+              <button data-mode="drop"><span>01</span><span class="pn">Drop</span></button>
+              <button class="active" data-mode="musica"><span>02</span><span class="pn">Música</span></button>
+              <button data-mode="batalla"><span>03</span><span class="pn">Batalla</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CATÁLOGO ============ -->
+<section id="museo" data-screen-label="DISCOGRAFIA">
+  <div class="sec-head">
+    <div>
+      <div class="sec-index">02 — DISCOGRAFÍA</div>
+      <h2 class="sec-title">EL <span class="stroke">CATÁLOGO</span></h2>
+    </div>
+    <p class="sec-note">Seis discos. Años de pluma. Click en cada portada para abrir el tracklist completo.</p>
+  </div>
+
+  <div class="gallery" id="gallery">
+
+    <article class="piece" data-album="underground-king">
+      <div class="piece-art" data-cursor data-label="ABRIR">
+        <div class="frame">
+          <img src="assets/underground-king.png" alt="Underground King" loading="lazy">
+          <div class="spot"></div>
+          <div class="open-tag">Abrir expediente +</div>
+        </div>
+      </div>
+      <div class="piece-info">
+        <div class="plaque">
+          <div class="p-year">2026 · LP</div>
+          <div class="p-title">Underground<br>King</div>
+          <p class="p-desc">El disco que coronó a Eptos como referente del rap mexicano. Boom bap crudo, pluma fina y la certeza de quien ya sabía que venía a reinar desde abajo.</p>
+          <div class="p-specs">
+            <div>TRACKS<b>11</b></div>
+            <div>AÑO<b>2026</b></div>
+            <div>SELLO<b>Never Die</b></div>
+          </div>
+          <ol class="p-tracks">
+            <li>Intro · Underground<span class="t-dur">1:12</span></li>
+            <li>El que escribe<span class="t-dur">3:40</span></li>
+            <li>Es la E<span class="t-dur">3:05</span></li>
+            <li>Sonora 644<span class="t-dur">3:51</span></li>
+            <li>Tinta negra<span class="t-dur">2:58</span></li>
+            <li>Reyes sin corona<span class="t-dur">4:10</span></li>
+            <li>Never Die<span class="t-dur">3:22</span></li>
+            <li>Papel y pluma<span class="t-dur">3:33</span></li>
+          </ol>
+          <div class="p-actions">
+            <a class="mini solid" href="https://open.spotify.com/intl-es/artist/3fo4UvMNzZUCFS90Roh5iK" target="_blank" rel="noopener" data-cursor>Escuchar completo ↗</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="piece" data-album="epsplosive">
+      <div class="piece-art" data-cursor data-label="ABRIR">
+        <div class="frame">
+          <img src="assets/epsplosive.png" alt="Epsplosive" loading="lazy">
+          <div class="spot"></div>
+          <div class="open-tag">Abrir expediente +</div>
+        </div>
+      </div>
+      <div class="piece-info">
+        <div class="plaque">
+          <div class="p-year">2023 · LP</div>
+          <div class="p-title">Epsplosive</div>
+          <p class="p-desc">El regreso explosivo. Flows frescos, remates contundentes y trece tracks que confirman que la E nunca se fue.</p>
+          <div class="p-specs">
+            <div>TRACKS<b>13</b></div>
+            <div>AÑO<b>2023</b></div>
+            <div>SELLO<b>Never Die</b></div>
+          </div>
+          <ol class="p-tracks">
+            <li>Top Rank<span class="t-dur">2:06</span></li>
+            <li>Robar Tu Style<span class="t-dur">4:21</span></li>
+            <li>Ganas De...<span class="t-dur">3:51</span></li>
+            <li>Sólido<span class="t-dur">3:05</span></li>
+            <li>Pa' Mis Doggs<span class="t-dur">3:05</span></li>
+            <li>Verdadero Rap<span class="t-dur">8:05</span></li>
+            <li>Fronteras<span class="t-dur">4:34</span></li>
+            <li>Epsplosive<span class="t-dur">6:52</span></li>
+          </ol>
+          <div class="p-actions">
+            <a class="mini solid" href="https://open.spotify.com/intl-es/artist/3fo4UvMNzZUCFS90Roh5iK" target="_blank" rel="noopener" data-cursor>Escuchar completo ↗</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="piece" data-album="hacer-historia">
+      <div class="piece-art" data-cursor data-label="ABRIR">
+        <div class="frame">
+          <img src="assets/hacer-historia.png" alt="Hacer Historia" loading="lazy">
+          <div class="spot"></div>
+          <div class="open-tag">Abrir expediente +</div>
+        </div>
+      </div>
+      <div class="piece-info">
+        <div class="plaque">
+          <div class="p-year">2019 · LP</div>
+          <div class="p-title">Hacer<br>Historia</div>
+          <p class="p-desc">El punto de inflexión. Videos musicales, producción elevada y doce temas que demuestran por qué Eptos Uno vino a quedarse.</p>
+          <div class="p-specs">
+            <div>TRACKS<b>12</b></div>
+            <div>AÑO<b>2019</b></div>
+            <div>SELLO<b>Never Die</b></div>
+          </div>
+          <ol class="p-tracks">
+            <li>Red Eyes<span class="t-dur">4:22</span></li>
+            <li>Esto<span class="t-dur">3:47</span></li>
+            <li>Celebrar (feat. Phyz Eye)<span class="t-dur">3:49</span></li>
+            <li>Un Momento<span class="t-dur">3:51</span></li>
+            <li>Adicción<span class="t-dur">3:02</span></li>
+            <li>Desde Ayer<span class="t-dur">3:58</span></li>
+            <li>Mover, Mover (feat. Mike Diaz)<span class="t-dur">4:30</span></li>
+            <li>Compas<span class="t-dur">4:11</span></li>
+          </ol>
+          <div class="p-actions">
+            <a class="mini solid" href="https://open.spotify.com/intl-es/artist/3fo4UvMNzZUCFS90Roh5iK" target="_blank" rel="noopener" data-cursor>Escuchar completo ↗</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="piece" data-album="la-cocina-del-infierno">
+      <div class="piece-art" data-cursor data-label="ABRIR">
+        <div class="frame">
+          <img src="assets/la-cocina-del-infierno.png" alt="La Cocina del Infierno" loading="lazy">
+          <div class="spot"></div>
+          <div class="open-tag">Abrir expediente +</div>
+        </div>
+      </div>
+      <div class="piece-info">
+        <div class="plaque">
+          <div class="p-year">2015 · LP</div>
+          <div class="p-title">La Cocina<br>del Infierno</div>
+          <p class="p-desc">El disco más oscuro y caliente del catálogo. Beats duros, flow imparable y remates que dejan marca. La E cocinando fuego.</p>
+          <div class="p-specs">
+            <div>TRACKS<b>17</b></div>
+            <div>AÑO<b>2015</b></div>
+            <div>SELLO<b>Never Die</b></div>
+          </div>
+          <ol class="p-tracks">
+            <li>Cuarto lleno (feat. Jhazz)<span class="t-dur">3:28</span></li>
+            <li>La Cocina del Infierno<span class="t-dur">3:35</span></li>
+            <li>FTP (feat. Estis)<span class="t-dur">3:37</span></li>
+            <li>La Letra E es un 3<span class="t-dur">3:41</span></li>
+            <li>M.E.X.I.C.O.<span class="t-dur">3:36</span></li>
+            <li>Ruff KO (feat. Capaz)<span class="t-dur">4:45</span></li>
+            <li>Naufragio<span class="t-dur">3:58</span></li>
+            <li>Tengo una Idea (feat. Ivan Perez)<span class="t-dur">4:21</span></li>
+          </ol>
+          <div class="p-actions">
+            <a class="mini solid" href="https://open.spotify.com/intl-es/artist/3fo4UvMNzZUCFS90Roh5iK" target="_blank" rel="noopener" data-cursor>Escuchar completo ↗</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="piece" data-album="vacaciones-en-la-calle">
+      <div class="piece-art" data-cursor data-label="ABRIR">
+        <div class="frame">
+          <img src="assets/vacaciones-en-la-calle.png" alt="Vacaciones En La Calle" loading="lazy">
+          <div class="spot"></div>
+          <div class="open-tag">Abrir expediente +</div>
+        </div>
+      </div>
+      <div class="piece-info">
+        <div class="plaque">
+          <div class="p-year">2013 · LP</div>
+          <div class="p-title">Vacaciones<br>En La Calle</div>
+          <p class="p-desc">Cuatro años después, Eptos regresa con un disco cinético y global. Remixes de culto, colaboraciones internacionales y el sonido de quien ya jugó en ligas grandes.</p>
+          <div class="p-specs">
+            <div>TRACKS<b>17</b></div>
+            <div>AÑO<b>2013</b></div>
+            <div>SELLO<b>Never Die</b></div>
+          </div>
+          <ol class="p-tracks">
+            <li>Intro Horus<span class="t-dur">3:23</span></li>
+            <li>Spanics (feat. Elote El Barbaro)<span class="t-dur">2:03</span></li>
+            <li>Amsterdam (Remix)<span class="t-dur">2:57</span></li>
+            <li>Don't Play (feat. Dabeat Ramirez)<span class="t-dur">3:07</span></li>
+            <li>Criminal<span class="t-dur">1:37</span></li>
+            <li>Never Die Anthem 2<span class="t-dur">5:23</span></li>
+            <li>Dream Team (feat. NTM, Young Abel)<span class="t-dur">3:21</span></li>
+            <li>Outro<span class="t-dur">3:19</span></li>
+          </ol>
+          <div class="p-actions">
+            <a class="mini solid" href="https://open.spotify.com/intl-es/artist/3fo4UvMNzZUCFS90Roh5iK" target="_blank" rel="noopener" data-cursor>Escuchar completo ↗</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="piece" data-album="la-venganza-de-los-traumas">
+      <div class="piece-art" data-cursor data-label="ABRIR">
+        <div class="frame">
+          <img src="assets/la-venganza-de-los-traumas.png" alt="La Venganza de los Traumas" loading="lazy">
+          <div class="spot"></div>
+          <div class="open-tag">Abrir expediente +</div>
+        </div>
+      </div>
+      <div class="piece-info">
+        <div class="plaque">
+          <div class="p-year">2009 · LP</div>
+          <div class="p-title">La Venganza<br>de los Traumas</div>
+          <p class="p-desc">El segundo LP del mismo año. Más oscuro, más personal. La pluma de Eptos en sus temas más duros: la calle, la traición, el tiempo que no perdona.</p>
+          <div class="p-specs">
+            <div>TRACKS<b>18</b></div>
+            <div>AÑO<b>2009</b></div>
+            <div>SELLO<b>Never Die</b></div>
+          </div>
+          <ol class="p-tracks">
+            <li>Intro<span class="t-dur">3:45</span></li>
+            <li>L.V.D.T.<span class="t-dur">3:53</span></li>
+            <li>El Está Ahí (feat. Sopehs, Niutom)<span class="t-dur">4:16</span></li>
+            <li>Grilletes<span class="t-dur">2:31</span></li>
+            <li>Junglar (feat. Dj Shamo)<span class="t-dur">2:50</span></li>
+            <li>Contra el Asfalto<span class="t-dur">4:38</span></li>
+            <li>Mi Cama<span class="t-dur">2:29</span></li>
+            <li>La Calle Llora (feat. C. Kramer)<span class="t-dur">4:25</span></li>
+          </ol>
+          <div class="p-actions">
+            <a class="mini solid" href="https://open.spotify.com/intl-es/artist/3fo4UvMNzZUCFS90Roh5iK" target="_blank" rel="noopener" data-cursor>Escuchar completo ↗</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="piece" data-album="disciplina-nonstop">
+      <div class="piece-art" data-cursor data-label="ABRIR">
+        <div class="frame">
+          <img src="assets/disciplina-nonstop.png" alt="Disciplina Non Stop" loading="lazy">
+          <div class="spot"></div>
+          <div class="open-tag">Abrir expediente +</div>
+        </div>
+      </div>
+      <div class="piece-info">
+        <div class="plaque">
+          <div class="p-year">2009 · LP</div>
+          <div class="p-title">Disciplina<br>Non Stop</div>
+          <p class="p-desc">El debut. Boom bap crudo, crew completa y dieciséis tracks para presentar a un MC que venía en serio desde el primer día.</p>
+          <div class="p-specs">
+            <div>TRACKS<b>16</b></div>
+            <div>AÑO<b>2009</b></div>
+            <div>SELLO<b>Never Die</b></div>
+          </div>
+          <ol class="p-tracks">
+            <li>Intro<span class="t-dur">1:17</span></li>
+            <li>Step Back<span class="t-dur">1:30</span></li>
+            <li>Cicatrices (feat. Ente)<span class="t-dur">3:42</span></li>
+            <li>Quienes Quieren<span class="t-dur">3:12</span></li>
+            <li>Nueces (feat. Ente, Niutom)<span class="t-dur">3:12</span></li>
+            <li>Maltrato (feat. Danger AK)<span class="t-dur">4:17</span></li>
+            <li>Fuel<span class="t-dur">4:14</span></li>
+            <li>Yo Digo No<span class="t-dur">4:31</span></li>
+          </ol>
+          <div class="p-actions">
+            <a class="mini solid" href="https://open.spotify.com/intl-es/artist/3fo4UvMNzZUCFS90Roh5iK" target="_blank" rel="noopener" data-cursor>Escuchar completo ↗</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ LIGHTBOX ============ -->
+<div id="lightbox">
+  <div class="lb-bg" data-close></div>
+  <div class="lb-card">
+    <button class="lb-close" data-close data-cursor>✕</button>
+    <div class="lb-art" id="lbArt"></div>
+    <div class="lb-info" data-lenis-prevent>
+      <div class="lb-year" id="lbYear"></div>
+      <h3 class="lb-title" id="lbTitle"></h3>
+      <p class="lb-desc" id="lbDesc"></p>
+      <div class="lb-tracks">
+        <h4>Tracklist</h4>
+        <ol id="lbTracks"></ol>
+      </div>
+      <div class="lb-actions">
+        <a class="btn" id="lbPlayBtn" href="#" target="_blank" rel="noopener" data-cursor data-label="PLAY"><span>Reproducir álbum</span><span class="arr">↗</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ BATALLAS ============ -->
+<section id="batallas" data-screen-label="BATALLAS">
+  <div class="sec-head">
+    <div>
+      <div class="sec-index">03 — BATALLAS ESCRITAS</div>
+      <h2 class="sec-title">LÍNEA DE <span class="stroke">GUERRA</span></h2>
+    </div>
+    <p class="sec-note">SPIT MX — la primera liga de batallas escritas de América Latina, fundada en 2012. Esta es la línea del tiempo donde Eptos fue protagonista.</p>
+  </div>
+
+  <div class="bat-marquee">
+    <div class="track">
+      <span>TIEMPOS DE GUERRA</span><span>ELEVANDO EL JUEGO</span><span>LOS DIOSES DE LAS BATALLAS</span>
+      <span>TIEMPOS DE GUERRA</span><span>ELEVANDO EL JUEGO</span><span>LOS DIOSES DE LAS BATALLAS</span>
+    </div>
+  </div>
+
+  <div class="bat-snake" id="batTimeline">
+
+    <!-- Row 1 — L→R: #21 #20 #19 (más recientes) -->
+    <div class="bat-row">
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/gino2025.jpg" loading="lazy" alt="Eptos Uno vs Gino · BC 2025">
+          <div class="bat-nd__badge">#21 · 2025</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>GINO</div>
+            <div class="bat-nd__date">01/11/25 · BC</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/bigsoul2025.jpg" loading="lazy" alt="Eptos Uno vs Big Soul · BC 2025">
+          <div class="bat-nd__badge">#20 · 2025</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>BIG SOUL</div>
+            <div class="bat-nd__date">06/09/25</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/giro2025.jpg" loading="lazy" alt="Eptos Uno vs Giro · BC 2025">
+          <div class="bat-nd__badge">#19 · 2025</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>GIRO</div>
+            <div class="bat-nd__date">19/05/25</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+    </div>
+
+    <!-- Row 2 — R→L: #18 #17 #16 -->
+    <div class="bat-row bat-row--rev">
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/cevlade2025.jpg" loading="lazy" alt="Eptos Uno vs Cevladé · BC 2025">
+          <div class="bat-nd__badge">#18 · 2025</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>CEVLADÉ</div>
+            <div class="bat-nd__date">03/05/25</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/danger2024.jpg" loading="lazy" alt="Eptos Uno vs Danger · SPIT MX 2024">
+          <div class="bat-nd__badge">#17 · 2024</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>DANGER</div>
+            <div class="bat-nd__date">17/08/24</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/sipo2023.jpg" loading="lazy" alt="Eptos Uno vs Sipo Rematch · SPIT MX 2023">
+          <div class="bat-nd__badge">#16 · 2023</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>SIPO II</div>
+            <div class="bat-nd__date">02/12/23</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+    </div>
+
+    <!-- Row 3 — L→R: #15 #14 #13 -->
+    <div class="bat-row">
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/arsonal2023.jpg" loading="lazy" alt="Eptos Uno vs Arsonal · SPIT MX 2023">
+          <div class="bat-nd__badge">#15 · 2023</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>ARSONAL</div>
+            <div class="bat-nd__date">18/11/23</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/chiliparker2023.jpg" loading="lazy" alt="Eptos Uno vs Chili Parker · SPIT MX 2023">
+          <div class="bat-nd__badge">#14 · 2023</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>CHILI PARKER</div>
+            <div class="bat-nd__date">24/09/23</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/calismoov2023.jpg" loading="lazy" alt="Eptos Uno vs Cali Smoov · SPIT MX 2023">
+          <div class="bat-nd__badge">#13 · 2023</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>CALI SMOOV</div>
+            <div class="bat-nd__date">20/05/23</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+    </div>
+
+    <!-- Row 4 — R→L: #12 #11 #10 -->
+    <div class="bat-row bat-row--rev">
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/prodemm2022.jpg" loading="lazy" alt="Eptos Uno vs Prodemm · SPIT MX 2022">
+          <div class="bat-nd__badge">#12 · 2022</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>PRODEMM</div>
+            <div class="bat-nd__date">19/02/22</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/juanzarate2020.jpg" loading="lazy" alt="Eptos Uno vs Juan Zárate · SPIT MX 2020">
+          <div class="bat-nd__badge">#11 · 2020</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>JUAN ZÁRATE</div>
+            <div class="bat-nd__date">14/03/20</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/blueone2020.jpg" loading="lazy" alt="Eptos Uno vs Blue One · SPIT MX 2019">
+          <div class="bat-nd__badge">#10 · 2019</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>BLUE ONE</div>
+            <div class="bat-nd__date">21/12/19</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+    </div>
+
+    <!-- Row 5 — L→R: #9 #8 #7 -->
+    <div class="bat-row">
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/aczino2018.jpg" loading="lazy" alt="Eptos Uno vs Aczino · SPIT MX 2018">
+          <div class="bat-nd__badge">#9 · 2018</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>ACZINO</div>
+            <div class="bat-nd__date">21/01/18</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/mcklopedia2017.jpg" loading="lazy" alt="Eptos Uno vs Mcklopedia · SPIT MX 2017">
+          <div class="bat-nd__badge">#8 · 2017</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>MCKLOPEDIA</div>
+            <div class="bat-nd__date">19/08/17</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/proof2016.jpg" loading="lazy" alt="Eptos Uno vs Proof · SPIT MX 2016">
+          <div class="bat-nd__badge">#7 · 2016</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>PROOF</div>
+            <div class="bat-nd__date">21/05/16</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+    </div>
+
+    <!-- Row 6 — R→L: #6 #5 #4 -->
+    <div class="bat-row bat-row--rev">
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/kodigo2015.jpg" loading="lazy" alt="Eptos Uno vs Kodigo · SPIT MX 2015">
+          <div class="bat-nd__badge">#6 · 2015</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>KODIGO</div>
+            <div class="bat-nd__date">18/12/15</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/biancucci2015.jpg" loading="lazy" alt="Eptos Uno vs Biancucci · SPIT MX 2015">
+          <div class="bat-nd__badge">#5 · 2015</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>BIANCUCCI</div>
+            <div class="bat-nd__date">14/11/15</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/denter2015.jpg" loading="lazy" alt="Eptos Uno vs Denter · SPIT MX 2015">
+          <div class="bat-nd__badge">#4 · 2015</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>DENTER</div>
+            <div class="bat-nd__date">01/08/15</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+    </div>
+
+    <!-- Row 7 — L→R: #3 #2 #1 (más antiguas) -->
+    <div class="bat-row">
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/illmascaras2015.jpg" loading="lazy" alt="Eptos Uno vs Ill Mascaras · SPIT MX 2015">
+          <div class="bat-nd__badge">#3 · 2015</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>ILL MASCARAS</div>
+            <div class="bat-nd__date">11/01/15</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/sipo2014.jpg" loading="lazy" alt="Eptos Uno vs Sipo · SPIT MX 2014">
+          <div class="bat-nd__badge">#2 · 2014</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>SIPO</div>
+            <div class="bat-nd__date">15/02/14</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+      <article class="bat-nd" data-cursor data-label="VER">
+        <div class="bat-nd__img">
+          <img src="batallas/ezko2013.jpg" loading="lazy" alt="Eptos Uno vs Ezko · SPIT MX 2013">
+          <div class="bat-nd__badge">#1 · 2013</div>
+        </div>
+        <div class="bat-nd__body">
+          <div class="bat-nd__info">
+            <div class="bat-nd__vs"><em>vs</em>EZKO</div>
+            <div class="bat-nd__date">21/02/13</div>
+          </div>
+          <a class="bat-nd__cta" href="#" data-cursor>Ver <b>▶</b></a>
+        </div>
+      </article>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ FECHAS ============ -->
+<section id="fechas" data-screen-label="FECHAS">
+  <div class="sec-head">
+    <div>
+      <div class="sec-index">04 — EN VIVO</div>
+      <h2 class="sec-title">PRÓXIMAS <span class="stroke">FECHAS</span></h2>
+    </div>
+    <p class="sec-note">Eptos lo lleva a cada plaza. Estas son las próximas paradas confirmadas.</p>
+  </div>
+
+  <div class="dates">
+    <a class="date-row" href="#" data-cursor data-label="BOLETOS">
+      <div class="d-when"><span class="d-mon">JUN</span><span class="d-day">20</span><span class="d-yr">'26</span></div>
+      <div class="d-where"><div class="d-city">Guadalajara <em>· Jalisco</em></div><div class="d-venue">Sede por confirmar</div></div>
+      <div class="d-status open">Boletos</div>
+      <div class="d-cta">Conseguir <b>↗</b></div>
+    </a>
+    <a class="date-row" href="#" data-cursor data-label="BOLETOS">
+      <div class="d-when"><span class="d-mon">JUL</span><span class="d-day">04</span><span class="d-yr">'26</span></div>
+      <div class="d-where"><div class="d-city">Tijuana <em>· Baja California</em></div><div class="d-venue">Sede por confirmar</div></div>
+      <div class="d-status open">Boletos</div>
+      <div class="d-cta">Conseguir <b>↗</b></div>
+    </a>
+    <a class="date-row" href="#" data-cursor data-label="BOLETOS">
+      <div class="d-when"><span class="d-mon">JUL</span><span class="d-day">11</span><span class="d-yr">'26</span></div>
+      <div class="d-where"><div class="d-city">Tlaxcala <em>· Tlaxcala</em></div><div class="d-venue">Sede por confirmar</div></div>
+      <div class="d-status open">Boletos</div>
+      <div class="d-cta">Conseguir <b>↗</b></div>
+    </a>
+  </div>
+
+  <div class="ndm-band" id="ndmBand">
+    <div class="track">
+      <span>EL RAP EN MÉXICO NUNCA MUERE</span><span>EL RAP EN MÉXICO NUNCA MUERE</span><span>EL RAP EN MÉXICO NUNCA MUERE</span>
+      <span>EL RAP EN MÉXICO NUNCA MUERE</span><span>EL RAP EN MÉXICO NUNCA MUERE</span><span>EL RAP EN MÉXICO NUNCA MUERE</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COLECTIVO ============ -->
+<section id="colectivo" data-screen-label="COLECTIVO">
+  <div class="sec-head">
+    <div>
+      <div class="sec-index">05 — LA FAMILIA</div>
+      <h2 class="sec-title">EL <span class="stroke">COLECTIVO</span></h2>
+    </div>
+    <p class="sec-note">Eptos no camina solo. Detrás hay una crew y una liga que cambiaron las reglas del game en México.</p>
+  </div>
+
+  <div class="col-grid">
+    <div class="col-card" data-cursor>
+      <span class="bigmark">ND</span>
+      <img class="col-logo" src="assets/logo-neverdie.png" alt="Never Die" loading="lazy">
+      <div>
+        <div class="col-tag">Colectivo · Socio fundador</div>
+        <h3>Never Die</h3>
+        <p>El sello y la familia de Eptos. Una crew que entendió el hip-hop como forma de vida y que sostiene tanto la música como la cultura de la batalla escrita.</p>
+      </div>
+      <div class="col-foot">
+        <div class="stat"><b>∞</b><span>Hermandad</span></div>
+        <div class="stat"><b>MX</b><span>Raíz</span></div>
+      </div>
+    </div>
+
+    <div class="col-card" data-cursor>
+      <img class="col-logo circle" src="assets/logo-spit-circle.png" alt="SPIT Liga de Rap" loading="lazy">
+      <div>
+        <div class="col-tag">Liga de rap · Desde 2012</div>
+        <h3>SPIT MX</h3>
+        <p>"Regresando el valor al juego." La primera liga de batallas escritas de América Latina, fundada por Eptos Uno y Never Die. Donde la pluma vale más que el grito.</p>
+      </div>
+      <div class="col-foot">
+        <div class="stat"><b>2012</b><span>Desde</span></div>
+        <div class="stat"><b>1ª</b><span>de LATAM</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer data-screen-label="FOOTER">
+  <div class="foot-cta">
+    <div class="fc-k">Entra al mundo de Eptos</div>
+    <div class="fc-q">"¿Quién vino y cambió las reglas del game?"</div>
+    <div class="foot-links">
+      <a href="https://open.spotify.com/intl-es/artist/3fo4UvMNzZUCFS90Roh5iK" target="_blank" rel="noopener" data-cursor data-label="PLAY">
+        <span class="fl-no">01</span>
+        <span class="fl-name">Escúchalo</span>
+        <span class="fl-sub">Spotify · Apple Music</span>
+        <span class="fl-arr">↗</span>
+      </a>
+      <a href="#fechas" data-cursor data-label="VER">
+        <span class="fl-no">02</span>
+        <span class="fl-name">Velo en vivo</span>
+        <span class="fl-sub">Próximas fechas · Shows en vivo</span>
+        <span class="fl-arr">↗</span>
+      </a>
+      <a href="https://www.instagram.com/eptosuno/" target="_blank" rel="noopener" data-cursor data-label="SHOP">
+        <span class="fl-no">03</span>
+        <span class="fl-name">Vístete Never Die</span>
+        <span class="fl-sub">Drops limitados · Instagram</span>
+        <span class="fl-arr">↗</span>
+      </a>
+      <a href="#" data-open-modal="socials" data-cursor data-label="SIGUE">
+        <span class="fl-no">04</span>
+        <span class="fl-name">Sigue a Eptos</span>
+        <span class="fl-sub">Instagram · YouTube · Spotify</span>
+        <span class="fl-arr">↗</span>
+      </a>
+    </div>
+  </div>
+  <div class="foot-logo">
+    <img src="assets/logo-eptos.png" alt="Eptos Uno">
+  </div>
+  <div class="foot-big">ES LA E</div>
+  <div class="foot-meta">
+    <div class="socials">
+      <a href="https://www.instagram.com/eptosuno/" target="_blank" rel="noopener" data-cursor>Instagram</a>
+      <a href="https://www.youtube.com/channel/UC5ZySUZZvd4myYYcsjr24Og" target="_blank" rel="noopener" data-cursor>YouTube</a>
+      <a href="https://open.spotify.com/intl-es/artist/3fo4UvMNzZUCFS90Roh5iK" target="_blank" rel="noopener" data-cursor>Spotify</a>
+    </div>
+    <div class="cr">
+      © 2026 EPTOS UNO · NEVER DIE · SPIT MX — Obregón, Sonora, MX<br>
+      Sitio creado por <a href="https://alexander-oliva.com" target="_blank" rel="noopener">Alexander Oliva</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ MODAL REDES ============ -->
+<div id="modalSocials" class="modal-socials" aria-hidden="true">
+  <div class="ms-bg" data-close-modal></div>
+  <div class="ms-card">
+    <button class="ms-close" data-close-modal data-cursor>✕</button>
+    <div class="ms-title">Sigue a<br>Eptos Uno</div>
+    <nav class="ms-links">
+      <a href="https://www.instagram.com/eptosuno/" target="_blank" rel="noopener" data-cursor>
+        <span>Instagram</span><span>↗</span>
+      </a>
+      <a href="https://www.youtube.com/channel/UC5ZySUZZvd4myYYcsjr24Og" target="_blank" rel="noopener" data-cursor>
+        <span>YouTube</span><span>↗</span>
+      </a>
+      <a href="https://open.spotify.com/intl-es/artist/3fo4UvMNzZUCFS90Roh5iK" target="_blank" rel="noopener" data-cursor>
+        <span>Spotify</span><span>↗</span>
+      </a>
+      <a href="https://music.apple.com/es/artist/eptos-uno/489973156" target="_blank" rel="noopener" data-cursor>
+        <span>Apple Music</span><span>↗</span>
+      </a>
+    </nav>
+  </div>
+</div>
+
+<!-- ============ SCRIPTS ============ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="scripts/data.js"></script>
+<script src="scripts/main.js"></script>
+</body>
+</html>
